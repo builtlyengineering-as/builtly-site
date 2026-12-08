@@ -44,5 +44,10 @@
   "ns.kontakt.043": "portal.builtly.ai",
   "ns.kontakt._tittel": "Contact · Builtly",
   "ns.kontakt._beskrivelse": "Contact Builtly about consulting in geotechnics, structural engineering and building physics, independent control or software. Bassengbakken 4, Trondheim.",
-  "ns.kontakt.044": "<a class=\"btn\" href=\"/bli-kunde\">Book a demo or ask for a quote <span aria-hidden=\"true\">→</span></a>"
+  "ns.kontakt.044": "<a class=\"btn\" href=\"/bli-kunde\">Book a demo or ask for a quote <span aria-hidden=\"true\">→</span></a>",
+  "ns.kontakt.045": "<span class=\"t\">Management</span>",
+  "ns.kontakt.046": "Christine Nossum",
+  "ns.kontakt.047": "CEO",
+  "ns.kontakt.048": "Christine Nossum",
+  "ns.kontakt.049": "christine.nossum@builtly.ai"
 }
