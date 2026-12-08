@@ -47,7 +47,7 @@ from html.parser import HTMLParser
 
 ROT = pathlib.Path(__file__).resolve().parents[2]
 HER = pathlib.Path(__file__).resolve().parent
-VERSJON = "20261208-9"
+VERSJON = "20261208-10"
 SITE = "https://www.builtly.ai"
 PORTAL = "https://portal.builtly.ai"
 
