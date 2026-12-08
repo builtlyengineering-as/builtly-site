@@ -728,3 +728,10 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 @media (max-width:1000px){.medfra-logoer{display:grid;grid-template-columns:repeat(8,1fr);grid-auto-rows:40px;gap:14px 12px;align-items:center;justify-items:center}.medfra-logoer li{grid-column:span 2}.medfra-logoer li:nth-child(5){grid-column:2/span 2}}
 @media (max-width:640px){.medfra-logoer{grid-template-columns:1fr 1fr;grid-auto-rows:44px;gap:10px 16px}.medfra-logoer li,.medfra-logoer li:nth-child(5){grid-column:auto}.medfra-logoer li:last-child{grid-column:1/-1}.medfra .fl{height:calc(var(--h)*.9);width:calc(var(--b)*.9)}}
 
+/* ── runde 7: regnearket ved siden av «Slik jobber vi» (regneark.js). Lerretet tar først plass når skriptet kjører. ── */
+.arb-topp{margin-bottom:clamp(32px,4vw,56px)}
+.arb-topp .sek-hode{margin-bottom:0}
+.regneark{display:none;width:100%;height:336px;margin-top:34px}
+.regneark.klar{display:block}
+@media (min-width:832px) and (max-width:999px){.regneark{height:176px}}
+@media (min-width:1000px){.arb-topp{display:grid;grid-template-columns:minmax(0,1fr) clamp(380px,43%,600px);gap:clamp(32px,4.5vw,80px);align-items:start}.regneark{height:332px;margin-top:4px}}
