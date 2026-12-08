@@ -598,3 +598,20 @@ button.ap-kort[aria-pressed="true"]{border-color:var(--v-teal);box-shadow:0 0 0 
   .ms-skille{width:28px;height:36px;margin-top:-18px}
   .ap-teller button,.sk-bla button{min-width:40px;min-height:40px}
 }
+
+/* Opptak: ekte skjermopptak i vindusramme, med kapitler ved siden av (opptak.js) */
+.opptak{display:grid;gap:26px}
+.opptak-vindu video{display:block;width:100%;height:auto;aspect-ratio:1600/1020;background:var(--v-bg)}
+.opptak-knapp{flex:0 0 auto;border:1px solid var(--v-linje);background:var(--v-flate2);border-radius:99px;padding:1px 9px;letter-spacing:.06em;white-space:nowrap;color:var(--v-blekk)}
+.opptak-knapp:hover{border-color:var(--v-teal)}
+.opptak-knapp .s,.opptak-knapp.stoppet .p{display:none}
+.opptak-knapp.stoppet .s{display:inline}
+.opptak-kap{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.opptak-kap button{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 16px;width:100%;padding:18px 0 20px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.opptak-kap .k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--accent-soft);padding-top:5px}
+.opptak-kap b{font-size:18px;font-weight:600;letter-spacing:-.015em}
+.opptak-kap .t{grid-column:2;font-size:15px;color:var(--ink-soft)}
+.opptak-kap button::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--p,0)*100%);background:var(--accent-soft)}
+.opptak.klar .opptak-kap button:not(.aktiv):not(:hover):not(:focus-visible){opacity:.58}
+.opptak-note{margin:26px 0 0;max-width:86ch}
+@media (min-width:1000px){.opptak{grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:clamp(32px,4vw,64px);align-items:start}.opptak-kap{order:-1}}

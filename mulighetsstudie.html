@@ -16,14 +16,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/nettsted.css?v=20261208-7" />
-<link rel="stylesheet" href="/software.css?v=20261208-7" />
-<script src="/i18n.js?v=20261208-7" defer></script>
-<script src="/nettsted.js?v=20261208-7" defer></script>
-<script src="/tomt.js?v=20261208-7" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/kart.js?v=20261208-7" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/vindu.js?v=20261208-7" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/studie.js?v=20261208-7" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<link rel="stylesheet" href="/nettsted.css?v=20261208-8" />
+<link rel="stylesheet" href="/software.css?v=20261208-8" />
+<script src="/i18n.js?v=20261208-8" defer></script>
+<script src="/nettsted.js?v=20261208-8" defer></script>
+<script src="/tomt.js?v=20261208-8" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/kart.js?v=20261208-8" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/vindu.js?v=20261208-8" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/studie.js?v=20261208-8" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/opptak.js?v=20261208-8" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
 <noscript><style>[data-kartlag],.kun-js,.prov,.modlinje{display:none}</style></noscript>
 </head>
 <body>
@@ -138,6 +139,24 @@
       <div data-studie data-demo="#interesse"><figure class="ap-reserve"><img src="/bilder/demo/studie.png" width="1312" height="780" loading="lazy" alt="Mulighetsstudie: trinnene til venstre, resultatene i midten og alternativet i kartet" data-i18n-attr-alt="ns.mulighetsstudie.009"><figcaption data-i18n-html="ns.mulighetsstudie.010">Demoen trenger JavaScript. Bildet viser resultatene med tre alternativer på eksempeltomten.</figcaption></figure></div>
     </div>
     <p data-i18n-html="ns.mulighetsstudie.011" class="demo-note">Demoen regner i nettleseren med studiens regler og standardverdier: geometrien, sola, poengmodellen og byggherrens regnestykke. Den er forenklet. Naboer, terreng og planens egne felt er ikke med, og arkitekturen måles enklere. Tomten, planen og bestemmelsene er oppdiktet.</p>
+  </div>
+</section>
+
+<section class="sek opptak-sek" id="opptak">
+  <div class="w">
+    <div class="sek-hode"><div data-i18n-html="ns.mulighetsstudie.053" class="eyebrow"><span class="t">Fra Maps</span><span class="strek"></span><span>Opptak</span></div><h2 data-i18n-html="ns.mulighetsstudie.054" class="h2">Skissen starter <span class="aks">i kartet.</span></h2><p data-i18n-html="ns.mulighetsstudie.055" class="lede">Før studien kjøres, skisserer Autoplan bebyggelsen på tomten i Maps. Opptaket er fra en ekte eiendom, klippet og beskåret, i vanlig fart.</p></div>
+    <div class="opptak" data-opptak>
+      <div class="vindu opptak-vindu">
+        <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">app.builtly.ai · Maps · Autoplan</span><button type="button" class="opptak-knapp" hidden><span data-i18n-html="ns.mulighetsstudie.064" class="p">Pause</span><span data-i18n-html="ns.mulighetsstudie.065" class="s">Spill av</span></button><span data-i18n-html="ns.mulighetsstudie.062" class="eks">Opptak</span></div>
+        <video muted playsinline loop controls preload="none" poster="/opptak/autoplan.jpg" width="1600" height="1020" aria-label="Skjermopptak av Autoplan i Builtly Maps: tomten avgrenses, alternativene listes, og bebyggelsen endres når målene justeres." data-i18n-attr-aria-label="ns.mulighetsstudie.063"><source src="/opptak/autoplan.mp4" type="video/mp4"></video>
+      </div>
+      <ol class="opptak-kap">
+        <li><button type="button" data-fra="0"><span class="k">01</span><b data-i18n-html="ns.mulighetsstudie.056">Tomtegrensen er rammen</b><span data-i18n-html="ns.mulighetsstudie.057" class="t">Området følger eiendomsgrensen. Du kan også slå sammen flere eiendommer eller tegne området selv.</span></button></li>
+        <li><button type="button" data-fra="2.2"><span class="k">02</span><b data-i18n-html="ns.mulighetsstudie.058">Autoplan foreslår grep</b><span data-i18n-html="ns.mulighetsstudie.059" class="t">Flere alternativer på samme tomt, hvert med BYA, BRA, boliger og uterom.</span></button></li>
+        <li><button type="button" data-fra="7"><span class="k">03</span><b data-i18n-html="ns.mulighetsstudie.060">Dra i målene</b><span data-i18n-html="ns.mulighetsstudie.061" class="t">Endre bebygd areal, etasjer og antall bygg. Skissen og tallene oppdateres mens du drar.</span></button></li>
+      </ol>
+    </div>
+    <p data-i18n-html="ns.mulighetsstudie.066" class="liten opptak-note">Med «Fortsett i Mulighetsstudie» følger skissen med inn i studien. Der måles byggene på nytt mot naboer, terreng og plan, så tallene kan avvike fra anslaget i kartet. <a href="/maps">Les om Maps</a></p>
   </div>
 </section>
 

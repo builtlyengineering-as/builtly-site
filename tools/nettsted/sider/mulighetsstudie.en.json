@@ -51,5 +51,19 @@
   "ns.mulighetsstudie.051": "<span class=\"k\">← 01 · Find</span><b>Maps</b>",
   "ns.mulighetsstudie.052": "<span class=\"k\">03 · Develop →</span><b>Prosjekthotell</b>",
   "ns.mulighetsstudie._tittel": "Mulighetsstudie · Software · Builtly",
-  "ns.mulighetsstudie._beskrivelse": "Mulighetsstudie, the feasibility study for property development. What can the site take? From property to decision basis: zoning, development alternatives, area schedule, sun and shadow and project economics."
+  "ns.mulighetsstudie._beskrivelse": "Mulighetsstudie, the feasibility study for property development. What can the site take? From property to decision basis: zoning, development alternatives, area schedule, sun and shadow and project economics.",
+  "ns.mulighetsstudie.053": "<span class=\"t\">From Maps</span><span class=\"strek\"></span><span>Recording</span>",
+  "ns.mulighetsstudie.054": "The sketch starts <span class=\"aks\">on the map.</span>",
+  "ns.mulighetsstudie.055": "Before the study runs, Autoplan sketches the buildings on the site in Maps. The recording is from a real property, cut and cropped, at normal speed.",
+  "ns.mulighetsstudie.056": "The site boundary sets the frame",
+  "ns.mulighetsstudie.057": "The area follows the property boundary. You can also combine several properties or draw the area yourself.",
+  "ns.mulighetsstudie.058": "Autoplan proposes layouts",
+  "ns.mulighetsstudie.059": "Several alternatives on the same site, each with BYA (site coverage), floor area, homes and outdoor space.",
+  "ns.mulighetsstudie.060": "Drag the targets",
+  "ns.mulighetsstudie.061": "Change built-up area, storeys and number of buildings. The sketch and the figures update as you drag.",
+  "ns.mulighetsstudie.062": "Recording",
+  "ns.mulighetsstudie.063": "Screen recording of Autoplan in Builtly Maps: the site is outlined, the alternatives are listed, and the buildings change as the targets are adjusted.",
+  "ns.mulighetsstudie.064": "Pause",
+  "ns.mulighetsstudie.065": "Play",
+  "ns.mulighetsstudie.066": "«Fortsett i Mulighetsstudie» (Continue in Mulighetsstudie) carries the sketch into the study. There the buildings are measured again against neighbours, terrain and the plan, so the figures can differ from the estimate on the map. <a href=\"/maps\">Read about Maps</a>"
 }
