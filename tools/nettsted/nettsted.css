@@ -674,3 +674,32 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 .skjerm.ekte{margin:0;padding:0;overflow:hidden;background:var(--bg)}
 .skjerm.ekte img{display:block;width:100%;height:auto}
 .liten a{text-decoration:underline;text-underline-offset:2px}
+
+/* ---------- runde 5: lys forside ---------- */
+/* Forsiden står på papir. Mørkt er aksent: softwarekortet, kontrollkortet og bunnteksten. */
+/* toppen: papir med et svakt tegnerutenett som toner ut mot venstre */
+.ftopp{position:relative;overflow:hidden;background:var(--bg);padding-block:clamp(56px,7vw,116px) clamp(52px,6vw,100px);border-bottom:1px solid var(--line)}
+.ftopp::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-position:right top;-webkit-mask-image:radial-gradient(62% 95% at 96% 12%,#000 0%,transparent 74%);mask-image:radial-gradient(62% 95% at 96% 12%,#000 0%,transparent 74%)}
+.ftopp::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(42% 62% at 90% 14%,rgba(20,184,166,.11),transparent 72%)}
+.ftopp .w{position:relative;z-index:1}
+.ftopp .lede b{color:var(--ink);font-weight:600}
+.ftopp .btns{margin-top:32px}
+@media (max-width:700px){.ftopp::before{background-size:40px 40px}}
+
+/* arbeidsmåten på papir: tre lag som kort med fargestrek, og «ikke / hos oss» som lys tabell */
+.arb-lys .lag3{border:0;gap:16px}
+.arb-lys .lag3>div{background:var(--bg);border:1px solid var(--line-strong);border-top:2px solid var(--accent-soft)}
+.arb-lys .lag3>div:nth-child(2){border-top-color:#B57107}
+.arb-lys .lag3>div:nth-child(3){border-top-color:var(--ink)}
+.arb-lys .lag3>div:last-child{border-right:1px solid var(--line-strong)}
+.arb-lys .lag3 .l{color:var(--accent-soft)}
+.arb-lys .lag3 .l.ber{color:#8A5A07}
+.arb-lys .lag3 .l.ing{color:var(--ink)}
+.arb-lys .lag3 p{color:var(--ink-soft)}
+.arb-lys .kontrast.atte.lys{border-color:var(--line-strong);background:var(--bg)}
+.arb-lys .kontrast.atte.lys>div{border-color:var(--line-strong)!important}
+.arb-lys .kontrast.atte.lys .pris-k{background:rgba(20,184,166,.07)}
+.arb-lys .uendret{border-top-color:var(--line-strong)}
+.arb-lys .uendret .l{color:var(--accent-soft)}
+.arb-lys .uendret.nytt b{color:var(--accent-ink)}
+@media (max-width:900px){.arb-lys .lag3>div{border-bottom:1px solid var(--line-strong)}}
