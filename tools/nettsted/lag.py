@@ -20,6 +20,8 @@ Kildene ligger her i tools/nettsted/:
   terreng.js             terrenget i toppen av forsiden: høydekurver, sporpartikler og avlesninger (meta: skript: terreng).
   regneark.js            regnearket ved «Slik jobber vi» på forsiden: bjelke, fagverk, lastnedføring og
                          skråningsstabilitet, regnet for hvert bilde. Test: node tools/nettsted/test_regneark.mjs
+  lopet.js               løpet ved «Fra tomt til overlevering» på forsiden: tomten måles, volumene reiser seg,
+                         husene bygges og boligene selges. Regnet av tomt.js (meta: skript: tomt,lopet).
 
 Softwaresidene deler tre biter som lages her, så de er like på alle sidene:
   {{MODULER:<modul>}}    modullinja i toppen, med den aktive modulen markert (tom = ingen aktiv).
@@ -44,7 +46,7 @@ from html.parser import HTMLParser
 
 ROT = pathlib.Path(__file__).resolve().parents[2]
 HER = pathlib.Path(__file__).resolve().parent
-VERSJON = "20261208-5"
+VERSJON = "20261208-6"
 SITE = "https://www.builtly.ai"
 PORTAL = "https://portal.builtly.ai"
 
@@ -562,7 +564,7 @@ def main():
     print("skrev uavhengig-kontroll.html (ny topp og kontakt)")
     (ROT / "nettsted.css").write_text((HER / "nettsted.css").read_text(encoding="utf-8"), encoding="utf-8")
     (ROT / "nettsted.js").write_text((HER / "nettsted.js").read_text(encoding="utf-8"), encoding="utf-8")
-    for navn in ("software.css", "vindu.js", "tomt.js", "kart.js", "autoplan.js", "studie.js", "terreng.js", "regneark.js"):
+    for navn in ("software.css", "vindu.js", "tomt.js", "kart.js", "autoplan.js", "studie.js", "terreng.js", "regneark.js", "lopet.js"):
         (ROT / navn).write_text((HER / navn).read_text(encoding="utf-8"), encoding="utf-8")
     print(f"i18n.js: {len(alle_no)} nøkler i NETTSTED-2026")
 
