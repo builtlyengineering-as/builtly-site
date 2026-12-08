@@ -1,6 +1,7 @@
 /* Opptak: et skjermopptak i vindusramme med kapitler ved siden av.
  *
- * Markeringen er [data-opptak] med en <video muted loop playsinline controls preload="none">,
+ * Markeringen er [data-opptak] med en <video muted loop playsinline controls preload="none">
+ * (plakaten er bakgrunnsbilde via --plakat / --plakat-smal, kildene kan ha media="..."),
  * en .opptak-knapp (pause / spill av) og kapitler som <button data-fra="sekunder">.
  *
  * Uten skript: nettleserens egne kontroller, og ingenting lastes for noen trykker.
@@ -27,6 +28,13 @@
     var synlig = !('IntersectionObserver' in window);
     var bilde = 0;
     var aktiv = -1;
+
+    // Smal skjerm har et eget utsnitt: <source media="..."> velges her ogsaa, for nettlesere som ikke leser media paa <source>.
+    var kilder = video.querySelectorAll('source');
+    for (var s = 0; s < kilder.length; s++) {
+      var m = kilder[s].getAttribute('media');
+      if (!m || !window.matchMedia || window.matchMedia(m).matches) { video.src = kilder[s].getAttribute('src'); break; }
+    }
 
     video.removeAttribute('controls');
     video.muted = true;
@@ -67,7 +75,9 @@
       tegn();
       if (onsket && synlig && !document.hidden) {
         var p = video.play();
-        if (p && typeof p.catch === 'function') p.catch(function () { onsket = false; tegn(); });
+        // Bare et avslag fra nettleseren (autostart ikke tillatt) betyr at brukeren maa trykke selv.
+        // Et avbrudd fordi filmen ble rullet ut av bildet er ikke et avslag.
+        if (p && typeof p.catch === 'function') p.catch(function (e) { if (e && e.name === 'NotAllowedError') { onsket = false; tegn(); } });
       } else {
         video.pause();
       }
@@ -88,6 +98,8 @@
         if (video.readyState >= 1) hopp();
         else { video.addEventListener('loadedmetadata', hopp, { once: true }); video.preload = 'auto'; video.load(); }
         if (!rolig) onsket = true;
+        // Paa smal skjerm ligger kapitlene under filmen: ta filmen inn i bildet, ellers hopper den usett.
+        if (!synlig && video.scrollIntoView) video.scrollIntoView({ block: 'nearest', behavior: rolig ? 'auto' : 'smooth' });
         oppdater();
       });
     });

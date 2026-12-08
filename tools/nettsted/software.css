@@ -601,7 +601,8 @@ button.ap-kort[aria-pressed="true"]{border-color:var(--v-teal);box-shadow:0 0 0 
 
 /* Opptak: ekte skjermopptak i vindusramme, med kapitler ved siden av (opptak.js) */
 .opptak{display:grid;gap:26px}
-.opptak-vindu video{display:block;width:100%;height:auto;aspect-ratio:1600/1020;background:var(--v-bg)}
+.opptak-vindu video{display:block;width:100%;height:auto;aspect-ratio:1600/1020;background:var(--v-bg) var(--plakat,none) center/cover no-repeat}
+@media (max-width:699px){.opptak-vindu video{aspect-ratio:1080/1600;background-image:var(--plakat-smal,var(--plakat,none))}}
 .opptak-knapp{flex:0 0 auto;border:1px solid var(--v-linje);background:var(--v-flate2);border-radius:99px;padding:1px 9px;letter-spacing:.06em;white-space:nowrap;color:var(--v-blekk)}
 .opptak-knapp:hover{border-color:var(--v-teal)}
 .opptak-knapp .s,.opptak-knapp.stoppet .p{display:none}
