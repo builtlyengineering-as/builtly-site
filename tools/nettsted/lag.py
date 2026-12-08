@@ -17,7 +17,7 @@ Kildene ligger her i tools/nettsted/:
   tomt.js                regnemotoren bak produktdemoene. Test: node tools/nettsted/test_tomt.mjs
   kart.js                det tegnede eksempelkartet demoene bruker, i 2D og 3D.
   autoplan.js, studie.js demoene av Autoplan (Maps) og Mulighetsstudie. De bruker tomt.js og kart.js.
-  terreng.js             høydekurvene som driver i toppen av forsiden (meta: skript: terreng).
+  terreng.js             terrenget i toppen av forsiden: høydekurver, sporpartikler og avlesninger (meta: skript: terreng).
 
 Softwaresidene deler tre biter som lages her, så de er like på alle sidene:
   {{MODULER:<modul>}}    modullinja i toppen, med den aktive modulen markert (tom = ingen aktiv).
@@ -42,7 +42,7 @@ from html.parser import HTMLParser
 
 ROT = pathlib.Path(__file__).resolve().parents[2]
 HER = pathlib.Path(__file__).resolve().parent
-VERSJON = "20261208-3"
+VERSJON = "20261208-4"
 SITE = "https://www.builtly.ai"
 PORTAL = "https://portal.builtly.ai"
 
