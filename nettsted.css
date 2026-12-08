@@ -717,11 +717,14 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 .ftopp .topp-en>div:first-child>:nth-child(4){animation-delay:.21s}
 .ftopp .topp-en>div:first-child>:nth-child(5){animation-delay:.27s}
 /* selskapene som har vært med fra starten: én rolig rad i blekk */
-.medfra{display:flex;flex-wrap:wrap;align-items:center;gap:18px clamp(24px,3.2vw,48px);margin-top:clamp(40px,5vw,76px);padding-top:22px;border-top:1px solid var(--line-strong);animation:ftopp-inn .9s cubic-bezier(.2,.7,.2,1) .4s both}
-.medfra-l{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);white-space:nowrap}
-.medfra-logoer{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:18px clamp(22px,2.8vw,44px)}
+.medfra{margin-top:clamp(40px,5vw,76px);padding-top:22px;border-top:1px solid var(--line-strong);animation:ftopp-inn .9s cubic-bezier(.2,.7,.2,1) .4s both}
+.medfra-logoer{list-style:none;margin:0;padding:0;display:flex;align-items:center;justify-content:space-between;gap:18px 22px}
 .medfra-logoer li{display:flex}
 .medfra .fl{display:block;width:var(--b);height:var(--h);background:var(--ink);opacity:.5;-webkit-mask:var(--m) left center/auto 100% no-repeat;mask:var(--m) left center/auto 100% no-repeat;transition:opacity .25s ease}
 .medfra .fl:hover{opacity:.85}
-@media (max-width:640px){.medfra{flex-direction:column;align-items:flex-start}.medfra-logoer{gap:16px 28px}.medfra .fl{height:calc(var(--h)*.8);width:calc(var(--b)*.8)}}
+/* Logoene står uten etikett. På bred skjerm fordeles de fra kant til kant på én rad. Under 1000 px får de
+   ikke plass på én rad. Da står de i et fast rutenett, sentrert i like ruter:
+   fire og tre på nettbrett, to og to på mobil med den sjuende midtstilt. Aldri en fri ombrekking. */
+@media (max-width:1000px){.medfra-logoer{display:grid;grid-template-columns:repeat(8,1fr);grid-auto-rows:40px;gap:14px 12px;align-items:center;justify-items:center}.medfra-logoer li{grid-column:span 2}.medfra-logoer li:nth-child(5){grid-column:2/span 2}}
+@media (max-width:640px){.medfra-logoer{grid-template-columns:1fr 1fr;grid-auto-rows:44px;gap:10px 16px}.medfra-logoer li,.medfra-logoer li:nth-child(5){grid-column:auto}.medfra-logoer li:last-child{grid-column:1/-1}.medfra .fl{height:calc(var(--h)*.9);width:calc(var(--b)*.9)}}
 
