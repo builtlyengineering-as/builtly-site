@@ -38,6 +38,11 @@
   "ns.software.037": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg><span><b>You own the data.</b> We do not see your projects unless you invite us.</span>",
   "ns.software.038": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg><span><b>Use the software with or without consulting.</b></span>",
   "ns.software.039": "Or call us",
+  "ns.software.040": "Pause",
+  "ns.software.041": "Play",
+  "ns.software.042": "Recording",
+  "ns.software.043": "Screen recording of Autoplan in Builtly Maps: the alternatives are browsed on a real site, each with site coverage, floor area, homes and outdoor space.",
+  "ns.software.044": "Screen recording from a feasibility study in Builtly, edited and sped up: the volumes in 3D terrain and in Google 3D, sun and shadow through the day, and the summary in the report.",
   "ns.software._tittel": "Software · Builtly",
   "ns.software._beskrivelse": "One platform, four modules that follow the development project: Maps, Mulighetsstudie, Prosjekthotell and Salgskonsoll."
 }

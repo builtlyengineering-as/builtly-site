@@ -601,8 +601,8 @@ button.ap-kort[aria-pressed="true"]{border-color:var(--v-teal);box-shadow:0 0 0 
 
 /* Opptak: ekte skjermopptak i vindusramme, med kapitler ved siden av (opptak.js) */
 .opptak{display:grid;gap:26px}
-.opptak-vindu video{display:block;width:100%;height:auto;aspect-ratio:1600/860;background:var(--v-bg) var(--plakat,none) center/cover no-repeat}
-@media (max-width:699px){.opptak-vindu video{aspect-ratio:1080/1600;background-image:var(--plakat-smal,var(--plakat,none))}}
+.opptak-vindu video{display:block;width:100%;height:auto;aspect-ratio:var(--forhold,1600/860);background:var(--v-bg) var(--plakat,none) center/cover no-repeat}
+@media (max-width:699px){.opptak-vindu video{aspect-ratio:var(--forhold-smal,1080/1600);background-image:var(--plakat-smal,var(--plakat,none))}}
 .opptak-knapp{flex:0 0 auto;border:1px solid var(--v-linje);background:var(--v-flate2);border-radius:99px;padding:1px 9px;letter-spacing:.06em;white-space:nowrap;color:var(--v-blekk)}
 .opptak-knapp:hover{border-color:var(--v-teal)}
 .opptak-knapp .s,.opptak-knapp.stoppet .p{display:none}
@@ -616,3 +616,18 @@ button.ap-kort[aria-pressed="true"]{border-color:var(--v-teal);box-shadow:0 0 0 
 .opptak.klar .opptak-kap button:not(.aktiv):not(:hover):not(:focus-visible){opacity:.58}
 .opptak-note{margin:26px 0 0;max-width:86ch}
 @media (min-width:1000px){.opptak{grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:clamp(32px,4vw,64px);align-items:start}.opptak-kap{order:-1}}
+/* .bred: filmen i full bredde, kapitlene i en rad under. I mørk seksjon følger kapitlene de mørke fargene. */
+.mork .opptak-kap{border-top-color:var(--line-dark-strong)}
+.mork .opptak-kap button{border-bottom-color:var(--line-dark)}
+.mork .opptak-kap .k{color:var(--accent-bright)}
+.mork .opptak-kap .t{color:var(--dark-mid)}
+.mork .opptak-kap button::after{background:var(--accent-bright)}
+.mork .opptak.klar .opptak-kap button:not(.aktiv):not(:hover):not(:focus-visible){opacity:.72}
+@media (min-width:1000px){.opptak.bred{grid-template-columns:minmax(0,1fr);gap:28px}.opptak.bred .opptak-kap{order:0}}
+@media (min-width:1200px){.opptak.bred .opptak-kap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 clamp(18px,2vw,32px);border-top:0}
+  .opptak.bred .opptak-kap li{display:grid}
+  .opptak.bred .opptak-kap button{grid-template-columns:minmax(0,1fr);align-content:start;gap:6px;padding:16px 0 0;border-bottom:0;border-top:1px solid var(--line)}
+  .mork .opptak.bred .opptak-kap button{border-top-color:var(--line-dark-strong)}
+  .opptak.bred .opptak-kap .k{padding-top:0}
+  .opptak.bred .opptak-kap .t{grid-column:1;font-size:14.5px}
+  .opptak.bred .opptak-kap button::after{top:-1px;bottom:auto}}

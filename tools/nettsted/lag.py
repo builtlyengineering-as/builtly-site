@@ -16,7 +16,9 @@ Kildene ligger her i tools/nettsted/:
   vindu.js               modullinja, produktvinduene og interesseskjemaet på softwaresidene.
   tomt.js                regnemotoren bak produktdemoene. Test: node tools/nettsted/test_tomt.mjs
   kart.js                det tegnede eksempelkartet demoene bruker, i 2D og 3D.
-  autoplan.js, studie.js demoene av Autoplan (Maps) og Mulighetsstudie. De bruker tomt.js og kart.js.
+  autoplan.js            demoen av Autoplan på /maps. Bruker tomt.js og kart.js.
+  studie.js              demoen av Mulighetsstudie. Ikke lastet av noen side: filmen i /opptak/ tok plassen
+                         på /mulighetsstudie 8. des 2026. Fila ligger igjen til det er bestemt om den skal slettes.
   terreng.js             terrenget i toppen av forsiden: høydekurver, sporpartikler og avlesninger (meta: skript: terreng).
   regneark.js            regnearket ved «Slik jobber vi» på forsiden: bjelke, fagverk, lastnedføring og
                          skråningsstabilitet, regnet for hvert bilde. Test: node tools/nettsted/test_regneark.mjs
@@ -47,7 +49,7 @@ from html.parser import HTMLParser
 
 ROT = pathlib.Path(__file__).resolve().parents[2]
 HER = pathlib.Path(__file__).resolve().parent
-VERSJON = "20261208-11"
+VERSJON = "20261208-12"
 SITE = "https://www.builtly.ai"
 PORTAL = "https://portal.builtly.ai"
 

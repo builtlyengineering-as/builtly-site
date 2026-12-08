@@ -16,13 +16,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/nettsted.css?v=20261208-11" />
-<link rel="stylesheet" href="/software.css?v=20261208-11" />
-<script src="/i18n.js?v=20261208-11" defer></script>
-<script src="/nettsted.js?v=20261208-11" defer></script>
-<script src="/tomt.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/kart.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/vindu.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<link rel="stylesheet" href="/nettsted.css?v=20261208-12" />
+<link rel="stylesheet" href="/software.css?v=20261208-12" />
+<script src="/i18n.js?v=20261208-12" defer></script>
+<script src="/nettsted.js?v=20261208-12" defer></script>
+<script src="/vindu.js?v=20261208-12" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/opptak.js?v=20261208-12" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
 <noscript><style>[data-kartlag],.kun-js,.prov,.modlinje{display:none}</style></noscript>
 </head>
 <body>
@@ -134,24 +133,9 @@
       </ul>
       <a data-i18n-html="ns.software.012" class="pil" href="/maps">Les mer om Maps <span aria-hidden="true">→</span></a>
     </div>
-    <div class="vindu maps" data-vindu data-kartlag data-start3d>
-      <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">maps.builtly.ai</span><span class="eks">Eksempeldata</span></div>
-      <div class="pv-kart">
-        <svg role="img" aria-label="Kart i 3D over et eksempelnabolag med en valgt eiendom"></svg>
-        <div class="pv-lagpanel">
-          <b>Kartlag</b>
-          <label><input type="checkbox" data-lag="flom" checked><span>Flomsoner (10–1000 år)</span></label>
-          <label><input type="checkbox" data-lag="regulering"><span>Reguleringsplan (arealformål)</span></label>
-          <label><input type="checkbox" data-lag="stoy"><span>Støysoner (veg/bane/fly)</span></label>
-        </div>
-        <div class="ap-seg liten ap-visning" role="group" aria-label="Perspektiv"><button type="button" data-perspektiv="0" aria-pressed="false">2D</button><button type="button" data-perspektiv="1" aria-pressed="true">3D</button></div>
-        <div class="pv-kort pv-eiekort" data-eiendomskort>
-          <span class="pv-eyebrow">Eiendom</span>
-          <div class="pv-tittel">Eksempelgata 12</div>
-          <div class="pv-fakta"><div><span>Gnr / bnr</span><b>100/415</b></div><div><span>Tomteareal</span><b>5 869 m²</b></div></div>
-          <div class="pv-rad"><span>Verdiestimat</span><b>30–38 mill. kr</b></div>
-        </div>
-      </div>
+    <div class="vindu opptak-vindu" data-opptak>
+      <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">maps.builtly.ai · Autoplan</span><button type="button" class="opptak-knapp" hidden><span data-i18n-html="ns.software.040" class="p">Pause</span><span data-i18n-html="ns.software.041" class="s">Spill av</span></button><span data-i18n-html="ns.software.042" class="eks">Opptak</span></div>
+      <video muted playsinline loop controls preload="none" width="1280" height="688" style="--forhold:1600/860;--forhold-smal:1600/860;--plakat:url(/opptak/autoplan-kort.jpg)" aria-label="Skjermopptak av Autoplan i Builtly Maps: alternativene blas gjennom på en ekte tomt, med BYA, BRA, boliger og uterom for hvert." data-i18n-attr-aria-label="ns.software.043"><source src="/opptak/autoplan-kort.mp4" type="video/mp4"></video>
     </div>
   </div></div>
 </section>
@@ -170,9 +154,9 @@
       </ul>
       <a data-i18n-html="ns.software.019" class="pil" href="/mulighetsstudie">Les mer om Mulighetsstudie <span aria-hidden="true">→</span></a>
     </div>
-    <div class="vindu studie kun-js" data-vindu>
-      <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">app.builtly.ai · Mulighetsstudie · Resultater</span><span class="eks">Eksempeldata</span></div>
-      <div class="mini" data-ministudie></div>
+    <div class="vindu opptak-vindu" data-opptak>
+      <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">app.builtly.ai · Mulighetsstudie</span><button type="button" class="opptak-knapp" hidden><span data-i18n-html="ns.software.040" class="p">Pause</span><span data-i18n-html="ns.software.041" class="s">Spill av</span></button><span data-i18n-html="ns.software.042" class="eks">Opptak</span></div>
+      <video muted playsinline loop controls preload="none" width="1280" height="720" style="--forhold:16/9;--forhold-smal:16/9;--plakat:url(/opptak/mulighetsstudie-kort.jpg)" aria-label="Skjermopptak fra en mulighetsstudie i Builtly, klippet og i økt fart: volumene i 3D-terreng og i Google 3D, sol og skygge gjennom dagen, og sammendraget i rapporten." data-i18n-attr-aria-label="ns.software.044"><source src="/opptak/mulighetsstudie-kort.mp4" type="video/mp4"></video>
     </div>
   </div></div>
 </section>
