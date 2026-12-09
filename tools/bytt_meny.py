@@ -16,7 +16,7 @@ import re
 import sys
 
 ROT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSJON = "20261208-12"
+VERSJON = "20261209-1"
 
 SIDER = {
     "apenhetsloven.html": "",
