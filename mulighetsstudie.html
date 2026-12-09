@@ -16,15 +16,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/nettsted.css?v=20261208-11" />
-<link rel="stylesheet" href="/software.css?v=20261208-11" />
-<script src="/i18n.js?v=20261208-11" defer></script>
-<script src="/nettsted.js?v=20261208-11" defer></script>
-<script src="/tomt.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/kart.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/vindu.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/studie.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
-<script src="/opptak.js?v=20261208-11" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<link rel="stylesheet" href="/nettsted.css?v=20261208-12" />
+<link rel="stylesheet" href="/software.css?v=20261208-12" />
+<script src="/i18n.js?v=20261208-12" defer></script>
+<script src="/nettsted.js?v=20261208-12" defer></script>
+<script src="/vindu.js?v=20261208-12" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
+<script src="/opptak.js?v=20261208-12" defer onerror="document.documentElement.classList.add('uten-skript')"></script>
 <noscript><style>[data-kartlag],.kun-js,.prov,.modlinje{display:none}</style></noscript>
 </head>
 <body>
@@ -98,7 +95,7 @@
       <div class="sw-om">
         <p data-i18n-html="ns.mulighetsstudie.002" class="sw-slag">Hva tåler tomten? <span class="aks">Analyser prosjektet ditt.</span></p>
         <p data-i18n-html="ns.mulighetsstudie.003" class="lede">Fra eiendom til beslutningsgrunnlag: regulering, utbyggingsalternativer, arealregnskap, sol og skygge og prosjektøkonomi, med målte og sporbare tall.</p>
-        <div data-i18n-html="ns.mulighetsstudie.004" class="btns"><a class="btn" href="#interesse">Book en demo <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#demo">Prøv en studie</a></div>
+        <div data-i18n-html="ns.mulighetsstudie.004" class="btns"><a class="btn" href="#interesse">Book en demo <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#demo">Se en studie</a></div>
       </div>
     </div>
     <nav class="moduler" aria-label="Modulene" data-i18n-attr-aria-label="ns.sw.moduler">
@@ -126,19 +123,27 @@
   <div class="w">
     <div class="demo-hode">
       <div>
-        <div data-i18n-html="ns.mulighetsstudie.005" class="eyebrow"><span class="t">02 · Vurder</span><span class="strek"></span><span>Prøv selv</span></div>
+        <div data-i18n-html="ns.mulighetsstudie.005" class="eyebrow"><span class="t">02 · Vurder</span><span class="strek"></span><span>Opptak</span></div>
         <h2 data-i18n-html="ns.mulighetsstudie.006" class="h2">Mulighetsstudie <span class="aks">i bruk.</span></h2>
       </div>
       <div>
-        <p data-i18n-html="ns.mulighetsstudie.007" class="lede">Gå gjennom en studie fra eiendom til rapport. Vinduet har studiens åtte trinn, og regner tre utbyggingsgrep, sol og skygge, poeng og tomteverdi på en eksempeltomt.</p>
-        <p data-i18n-html="ns.mulighetsstudie.008" class="prov">Prøv: trykk «Fortsett til eiendom» i vinduet under</p>
+        <p data-i18n-html="ns.mulighetsstudie.007" class="lede">Se en studie fra eiendom til rapport på under ett minutt. Opptaket er fra en ekte studie på en ekte tomt i Trondheim: tomt og plan, resultatene i 3D og den ferdige rapporten.</p>
       </div>
     </div>
-    <div class="vindu studie stor">
-      <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">app.builtly.ai · Mulighetsstudie · Eksempeltunet</span><span class="eks">Eksempeldata</span></div>
-      <div data-studie data-demo="#interesse"><figure class="ap-reserve"><img src="/bilder/demo/studie.png" width="1312" height="780" loading="lazy" alt="Mulighetsstudie: trinnene til venstre, resultatene i midten og alternativet i kartet" data-i18n-attr-alt="ns.mulighetsstudie.009"><figcaption data-i18n-html="ns.mulighetsstudie.010">Demoen trenger JavaScript. Bildet viser resultatene med tre alternativer på eksempeltomten.</figcaption></figure></div>
+    <div class="opptak bred" data-opptak>
+      <div class="vindu opptak-vindu">
+        <div class="vindu-topp"><span class="prikker"><i></i><i></i><i></i></span><span class="adr">app.builtly.ai · Mulighetsstudie</span><button type="button" class="opptak-knapp" hidden><span data-i18n-html="ns.mulighetsstudie.064" class="p">Pause</span><span data-i18n-html="ns.mulighetsstudie.065" class="s">Spill av</span></button><span data-i18n-html="ns.mulighetsstudie.062" class="eks">Opptak</span></div>
+        <video muted playsinline loop controls preload="none" width="1600" height="900" style="--forhold:16/9;--forhold-smal:1/1;--plakat:url(/opptak/mulighetsstudie.jpg);--plakat-smal:url(/opptak/mulighetsstudie-smal.jpg)" aria-label="Skjermopptak av en mulighetsstudie i Builtly: tomten skisseres i Maps, studien settes opp, resultatene vises i 3D med sol og skygge, bygg flyttes i planeditoren, og den ferdige rapporten blas gjennom." data-i18n-attr-aria-label="ns.mulighetsstudie.008"><source src="/opptak/mulighetsstudie-smal.mp4" type="video/mp4" media="(max-width:699px)"><source src="/opptak/mulighetsstudie.mp4" type="video/mp4"></video>
+      </div>
+      <ol class="opptak-kap">
+        <li><button type="button" data-fra="0"><span class="k">01</span><b data-i18n-html="ns.mulighetsstudie.071">Fra kartet til studien</b><span data-i18n-html="ns.mulighetsstudie.072" class="t">Autoplan skisserer tomten i Maps. Så gjøres studien klar: tomtegrense, kart, flyfoto og planregister hentes inn.</span></button></li>
+        <li><button type="button" data-fra="5.6"><span class="k">02</span><b data-i18n-html="ns.mulighetsstudie.073">Tomt, plan og program</b><span data-i18n-html="ns.mulighetsstudie.074" class="t">Byggbart areal tegnes i kartet, bestemmelsene leses fra planen, og målet og boligmiksen settes.</span></button></li>
+        <li><button type="button" data-fra="16.1"><span class="k">03</span><b data-i18n-html="ns.mulighetsstudie.075">Resultatene i 3D</b><span data-i18n-html="ns.mulighetsstudie.076" class="t">Volumene i terrenget og i Google 3D, og sol og skygge gjennom dagen.</span></button></li>
+        <li><button type="button" data-fra="27.9"><span class="k">04</span><b data-i18n-html="ns.mulighetsstudie.077">Tegn selv og sammenlign</b><span data-i18n-html="ns.mulighetsstudie.078" class="t">Bygg flyttes og endres i planeditoren, og alternativene sammenlignes på areal, boliger og poeng.</span></button></li>
+        <li><button type="button" data-fra="34.8"><span class="k">05</span><b data-i18n-html="ns.mulighetsstudie.079">Rapporten</b><span data-i18n-html="ns.mulighetsstudie.080" class="t">3D-skisser av alternativene, og den ferdige rapporten: fem konsepter, situasjonsplan, tomteverdi og anbefaling.</span></button></li>
+      </ol>
     </div>
-    <p data-i18n-html="ns.mulighetsstudie.011" class="demo-note">Demoen regner i nettleseren med studiens regler og standardverdier: geometrien, sola, poengmodellen og byggherrens regnestykke. Den er forenklet. Naboer, terreng og planens egne felt er ikke med, og arkitekturen måles enklere. Tomten, planen og bestemmelsene er oppdiktet.</p>
+    <p data-i18n-html="ns.mulighetsstudie.011" class="demo-note">Filmen er klippet sammen av fire skjermopptak fra en studie av en tomt i Trondheim. Klippene er beskåret og går i opptil fem ganger vanlig fart. Analysen tar noen minutter, og ventetiden er klippet bort. Studien er et utkast: tallene er modellberegninger som krever faglig kontroll.</p>
   </div>
 </section>
 
