@@ -51,6 +51,12 @@ ROT = pathlib.Path(__file__).resolve().parents[2]
 HER = pathlib.Path(__file__).resolve().parent
 VERSJON = "20261209-2"
 SITE = "https://www.builtly.ai"
+# Ikonlinjene i <head> på alle sidene. Filene ligger i roten av nettstedet (favicon.svg, favicon.ico,
+# icon-192.png, apple-touch-icon.png) og er laget av logomerket (logo-mark.png).
+IKONER = """<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />"""
 PORTAL = "https://portal.builtly.ai"
 
 CHEV = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>'
@@ -349,6 +355,7 @@ def side(meta, innhold):
 <title data-i18n="ns.{navn}._tittel">{tittel}</title>
 <meta name="description" content="{beskr}" data-i18n-attr-content="ns.{navn}._beskrivelse" />
 <meta name="theme-color" content="#FAFAF7" />
+{IKONER}
 <link rel="canonical" href="{kanon}" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="nb_NO" />
@@ -469,6 +476,12 @@ def uak_side():
     else:
         i = side_.index("</main>")
         side_ = side_[:i] + ny_kontakt + "\n" + side_[i:]
+    # Den gamle siden har sin egen <head>: ikonlinjene legges inn etter theme-color, én gang.
+    if 'rel="icon"' not in side_:
+        mt = re.search(r'<meta name="theme-color"[^>]*>\n', side_)
+        if not mt:
+            sys.exit("uavhengig-kontroll.html: fant ikke theme-color å legge ikonlinjene etter")
+        side_ = side_[:mt.end()] + IKONER + "\n" + side_[mt.end():]
     return sti, side_
 
 # ---------------------------------------------------------------------------
