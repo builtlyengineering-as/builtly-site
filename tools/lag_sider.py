@@ -405,9 +405,9 @@ def page(*, path, title, title_key, desc, desc_key, active, body, extra_css=""):
 <meta name="description" data-i18n-attr-content="{desc_key}" content="{_html.escape(desc, quote=True)}" />
 <meta name="theme-color" content="#FAFAF7" />
 <title data-i18n="{title_key}">{_html.escape(title)}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet" />
+<link rel="preload" as="font" type="font/woff2" href="/fonter/Manrope-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonter/Newsreader-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/fonter.css" />
 <style>
 {CSS_CORE}
 {extra_css}

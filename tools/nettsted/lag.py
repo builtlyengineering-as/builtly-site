@@ -363,9 +363,9 @@ def side(meta, innhold):
 <meta property="og:url" content="{kanon}" />
 <meta property="og:title" content="{tittel}" />
 <meta property="og:description" content="{beskr}" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+<link rel="preload" as="font" type="font/woff2" href="/fonter/Manrope-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonter/Newsreader-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/fonter.css" />
 <link rel="stylesheet" href="/nettsted.css?v={VERSJON}" />{stiler}
 <script src="/i18n.js?v={VERSJON}" defer></script>
 <script src="/nettsted.js?v={VERSJON}" defer></script>{ekstra}{uten_js}
