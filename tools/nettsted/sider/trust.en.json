@@ -32,5 +32,16 @@
  "ns.trust.031": "More about personal data, processors and retention is in the <a href=\"/privacy\">privacy statement</a>. The terms for the software are in the <a href=\"/terms\">terms of use</a>.",
  "ns.trust._tittel": "Security and data · Builtly",
  "ns.trust._beskrivelse": "How Builtly handles data in the software and in consulting: you own the data, data in the EU, no training on customer data, and which AI models we use.",
- "ns.trust.032": "Anthropic · OpenAI · Google · local models when needed"
+ "ns.trust.032": "Anthropic · OpenAI · Google · local models when needed",
+ "ns.trust.033": "<span>Operations</span>",
+ "ns.trust.034": "Uptime, measured and reported.",
+ "ns.trust.035": "Uptime",
+ "ns.trust.036": "Target 99.5%. Guaranteed 98%.",
+ "ns.trust.037": "Our target for Prosjekthotell is 99.5% uptime per month. The customer agreement guarantees 98%. Announced maintenance is excluded, and time we have not measured is never counted as uptime.",
+ "ns.trust.038": "Measurement",
+ "ns.trust.039": "Our own checkers, a report every month.",
+ "ns.trust.040": "Two checkers at different providers test the website, the server and the login every 30 seconds and every five minutes. The customer's operations contact gets a report every month with uptime, downtime, maintenance and incidents.",
+ "ns.trust.041": "Incidents",
+ "ns.trust.042": "Notice within 30 minutes.",
+ "ns.trust.043": "If the service is down, we notify the customer's operations contact within 30 minutes, around the clock, and update every hour until it is fixed. An incident report follows within five working days."
 }
