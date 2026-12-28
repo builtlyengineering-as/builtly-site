@@ -19,7 +19,7 @@
  "ns.trust.018": "Builtly sells software and takes on its own consulting work. The consultants have no access to software customers' projects unless the customer invites us in or orders consulting.",
  "ns.trust.019": "Storage",
  "ns.trust.020": "Data in the EU.",
- "ns.trust.021": "The database and files are hosted in the EU (Ireland). That each customer sees only its own projects is enforced in the database with row-level security.",
+ "ns.trust.021": "The database and files are hosted in the EU (Ireland). That each customer sees only its own projects is enforced by access control in the application, on the server.",
  "ns.trust.022": "AI",
  "ns.trust.023": "No training on customer data.",
  "ns.trust.024": "Builtly trains no models on customer data. The agents use Anthropic, OpenAI and Google. When needed, we use local open-source models on our own infrastructure.",
